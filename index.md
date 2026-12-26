@@ -1,8 +1,8 @@
-# Boundly: Land Area Measure — Privacy Policy
+# TapAcre: Land Area Measure — Privacy Policy
 
 _Effective: December 25, 2026_
 
-This policy covers the Android app **Boundly: Land Area Measure**
+This policy covers the Android app **TapAcre: Land Area Measure**
 (`com.boundly.boundly`), developed by Dmytro Sabitov. The app measures the area
 and perimeter of land on a map. It has no accounts, no sign-in and no servers of
 its own, so the developer does not receive your plots, your location or any
@@ -14,10 +14,10 @@ some data, as described below.
 - **Plots** you save (corners, their estimated precision, names and dates) are
   stored in the app's private storage on your device.
 - **Location.** If you allow it, the app uses your precise location to show where
-  you are on the map and, in Boundly Pro, to record a walk around a plot. It is
+  you are on the map and, in TapAcre Pro, to record a walk around a plot. It is
   used only while the app is in use, never in the background, and is not sent to
   the developer. The recorded corners are saved only if you save the plot.
-- **Purchase status.** The app remembers whether Boundly Pro was purchased.
+- **Purchase status.** The app remembers whether TapAcre Pro was purchased.
 - **Exports** (PDF, KML, GeoJSON) are created on your device and go only to the
   apps or people you choose to share them with.
 
@@ -39,8 +39,8 @@ Google processes this data under the
   you, you can change your choice under **Saved plots → Privacy settings**. You
   can also delete your advertising ID in your phone's settings. See
   [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
-  Boundly Pro shows no ads.
-- **Google Play Billing** processes the Boundly Pro purchase. The app never sees
+  TapAcre Pro shows no ads.
+- **Google Play Billing** processes the TapAcre Pro purchase. The app never sees
   your payment details.
 
 The developer does not sell your personal data.
