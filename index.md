@@ -1,6 +1,6 @@
 # TapAcre: Land Area Measure — Privacy Policy
 
-_Effective: December 25, 2026_
+_Effective: December 26, 2026_
 
 This policy covers the Android app **TapAcre: Land Area Measure**
 (`com.boundly.boundly`), developed by Dmytro Sabitov. The app measures the area
